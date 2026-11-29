@@ -31,19 +31,19 @@ This shields the central printed circuit board and separates the button holders/
 
 ### Week 4 Display Enclosure
 
+<img width="1442" height="854" alt="Screenshot 2026-11-27 230939" src="https://github.com/user-attachments/assets/698025e2-1154-4266-871d-c079402549a6" />
 
 
 
-* **Visual Appearance:** A compact rectangular housing featuring a recessed display window on the left, one oval and two circular cutouts stacked on the right face, internal support/alignment posts, and raised rectangular retention tabs along the top and sides[cite: 3].
-* **Purpose & Function:** Frames and shields the display module and adjacent front cutouts while providing external retention ribs/tabs and internal alignment geometry for solid mounting[cite: 3].
+Visual Appearance: Small rectangular enclosure with a left-hand viewing aperture. On the right-hand side are an oval and 2 circular apertures. There are also upper and side reinforcement/support lugs.
+
+<img width="1112" height="740" alt="Screenshot 2026-11-27 231256" src="https://github.com/user-attachments/assets/b1ba4dab-6a5e-4030-8c94-af33d49f5115" />
+
+Function: Protects and supports both the view-finder and right-hand apertures. External lugs/supports are provided together with internal support structures to allow for secure fixing of the enclosure.
 
 ---
 
 ## Repository Structure
+* /Enclosure Week-1: The enclosure for Aerodeck
+* /Enclosure Week-4: The enclosure for PicoScope-X
 
-
-└── stl/
-    ├── week1_main_enclosure.stl
-    ├── week1_buttons_5way.stl
-    ├── week1_buttons_aux.stl
-    └── week4_display_enclosure.stl
