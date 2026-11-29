@@ -43,6 +43,19 @@ Function: Protects and supports both the view-finder and right-hand apertures. E
 
 ---
 
+
+## Bill of Materials (BOM)
+
+| # | Item | Qty | Supplier | Cost / Item | Total Cost | Link |
+| :-: | :--- | :-: | :--- | :---: | :---: | :--- |
+| 1 | 1.75mm PLA Filament Spool (1kg) | 1 | Daraz | $14.50 | $14.50 | [Link](https://tinyurl.com/3usvxj6d) |
+| 2 | M1.4 M1.6 M2 M2.5 M3 Inserts & Screws Set | 1 | Daraz | $6.00 | $6.00 | [Link](https://www.daraz.com.bd/products/5007501500pcs-m14-m16-m2-m25-m3-black-steel-small-phillips-cross-flat-countersunk-head-screw-bolt-nut-set-assortment-kit-i547387671-s2576577064.html) |
+| 3 | Magnets | 15 | Daraz | $0.50 | $7.50 | [Link](https://www.daraz.com.bd/products/round-neodymium-magnet-without-hole-for-house-hole-diy-use-i531058485-s2549111532.html) |
+| 4 | Estimated total shipping | 1 | — | — | $2.00 | — |
+| | **Grand Total** | | | | **$30.00** | |
+
+---
+
 ## Repository Structure
 * /Enclosure Week-1: The enclosure for Aerodeck
 * /Enclosure Week-4: The enclosure for PicoScope-X
