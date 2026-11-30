@@ -19,9 +19,9 @@
 3. [2026-10-18: in this session i made the Cover for my casing and it was half done. I just made the battery get in , snap and lock part. other work is loading](#2026-10-18-in-this-session-i-made-the-cover-for-my-casing-an)
 4. [2026-10-18: In this session I made the upper cover according to the PCB. the work is almost done.Just left is finalizing.](#2026-10-18-in-this-session-i-made-the-upper-cover-according-)
 5. [2026-11-23: In this session i opened Autodeck fusion and made the encloser for week 1 for the Aerodeck v2 model. In the previous session i have built the encloser is no need in use.](#2026-11-23-in-this-session-i-opened-autodeck-fusion-and-made)
-6. [2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining](#2026-11-24-in-this-session-i-fully-completed-the-week-1-encl)
-7. [2026-11-27: In this session i started making enclosure dor week 3 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.](#2026-11-27-in-this-session-i-started-making-enclosure-dor-we)
-8. [2026-11-27: In this session i fully completed the week-3 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so](#2026-11-27-in-this-session-i-fully-completed-the-week-3-encl)
+6. [2026-11-24: In this session i fully completed the Week 1 enclosure. Week 2, 4 is remaining](#2026-11-24-in-this-session-i-fully-completed-the-week-1-encl)
+7. [2026-11-27: In this session i started making enclosure dor week 2 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.](#2026-11-27-in-this-session-i-started-making-enclosure-dor-we)
+8. [2026-11-27: In this session i fully completed the week-4 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so](#2026-11-27-in-this-session-i-fully-completed-the-week-4-encl)
 
 ## Design
 
@@ -111,19 +111,19 @@ I put down holes where it was necessary
 
 [Timelapse](https://lookout.hackclub.com/api/media/ff3fa87d-677b-4aaa-8c40-66418d0f0117/video.mp4)
 
-### 2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining
+### 2026-11-24: In this session i fully completed the Week 1 enclosure. Week 4 is remaining
 
 **2.15h**
 
-In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining
+In this session i fully completed the Week 1 enclosure. Week 4 is remaining
 
 [Timelapse](https://lookout.hackclub.com/api/media/63ffae11-59f6-491e-a403-cd9ba3f67202/video.mp4)
 
-### 2026-11-27: In this session i started making enclosure dor week 3 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.
+### 2026-11-27: In this session i started making enclosure dor week 4 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.
 
 **1.4h**
 
-In this session i started making enclosure dor week 3 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects. 
+In this session i started making enclosure dor week 4 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects. 
 
 my progress in this session-
 
@@ -135,11 +135,11 @@ my progress in this session-
 
 [Timelapse](https://lookout.hackclub.com/api/media/0fb2b75a-396f-4ba9-86b1-5773f8df1012/video.mp4)
 
-### 2026-11-27: In this session i fully completed the week-3 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so
+### 2026-11-27: In this session i fully completed the week-4 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so
 
 **4h**
 
-In this session i fully completed the week-3 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added some finishing and make it look like professional. This snew case snaps by magnets so very nice to uncover it!!
+In this session i fully completed the week-4 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added some finishing and make it look like professional. This snew case snaps by magnets so very nice to uncover it!!
 
 
 ![Screenshot 2026-11-27 231335](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/ad555732346f8192d285f4ecce5d1e944fb9f0212f2b1b8c35790a2b85f38c87.png)
