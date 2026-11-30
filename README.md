@@ -39,7 +39,7 @@ Visual Appearance: Small rectangular enclosure with a left-hand viewing aperture
 
 <img width="1112" height="740" alt="Screenshot 2026-11-27 231256" src="https://github.com/user-attachments/assets/b1ba4dab-6a5e-4030-8c94-af33d49f5115" />
 
-Function: Protects and supports both the view-finder and right-hand apertures. External lugs/supports are provided together with internal support structures to allow for secure fixing of the enclosure.
+Function: Protects and supports both the components like the PCB, RB2040 and display. There are 6 magnets designed to hold the back case of the main case. 4 pillars that will hold the PCB with the case.
 
 ---
 
