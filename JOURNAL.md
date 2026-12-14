@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 17.25h | 9 |
+| Week 2 | Tier 1 | 14.47h | 9 |
 
 ## Contents
 
@@ -159,7 +159,7 @@ also there a re many works remaining like finishing up github repository and oth
 
 ### 2026-12-14: In this session i reviced the old schematic. it wasnt able to repair, so i searched for new. I looked ointo other's schematic and found some new things. instead of use RP2050, i'' use STM 32 thats cal
 
-**4.78h**
+**2h**
 
 In this session i reviced the old schematic. it wasnt able to repair, so i searched for new. I looked ointo other's schematic and found some new things. instead of use RP2050, i'' use STM 32 thats called black pill.
 
@@ -186,5 +186,3 @@ Added new components
 removed and replaced many of the components
 
 ![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/ad72609ea3ed1b9a9897b8764600575b1c53f553ad69cbb1267e7366ec5c7fb5.png)
-
-[Timelapse](https://lookout.hackclub.com/api/media/658b5b48-cc29-421f-8825-6134cfaff5b6/video.mp4)
