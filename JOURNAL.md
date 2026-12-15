@@ -22,7 +22,7 @@
 6. [2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining](#2026-11-24-in-this-session-i-fully-completed-the-week-1-encl)
 7. [2026-11-27: In this session i started making enclosure dor week 3 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.](#2026-11-27-in-this-session-i-started-making-enclosure-dor-we)
 8. [2026-11-27: In this session i fully completed the week-3 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so](#2026-11-27-in-this-session-i-fully-completed-the-week-3-encl)
-9. [2026-12-14: In this session i reviced the old schematic. it wasnt able to repair, so i searched for new. I looked ointo other's schematic and found some new things. instead of use RP2050, i'' use STM 32 thats cal](#2026-12-14-in-this-session-i-reviced-the-old-schematic-it-wa)
+9. [2026-12-14: In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much](#2026-12-14-in-this-session-i-made-week-3-enclosure-this-proj)
 
 ## Design
 
@@ -157,32 +157,47 @@ also there a re many works remaining like finishing up github repository and oth
 
 [Timelapse](https://lookout.hackclub.com/api/media/6fe5085f-4f5a-4e5a-ad64-507e7dcd1841/video.mp4)
 
-### 2026-12-14: In this session i reviced the old schematic. it wasnt able to repair, so i searched for new. I looked ointo other's schematic and found some new things. instead of use RP2050, i'' use STM 32 thats cal
+### 2026-12-14: In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much
 
 **2h**
 
-In this session i reviced the old schematic. it wasnt able to repair, so i searched for new. I looked ointo other's schematic and found some new things. instead of use RP2050, i'' use STM 32 thats called black pill.
+In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much
 
-![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/e6bdd00eaf9d967fba8fb73046b93f30aa7ee7ffdb56ae7aa0201655c2513023.png)
+This enclosure will look like a aminecraft alley, so it will be cube shaped. But as it will look more cute in round rectangular, so i made that round.
 
-it is really great for my MCU as it has more GPIO pins and it is pretty good to handle all of the pins .
+![Screenshot 2026-12-15 230806](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/24672d543e28c953be01796e0ff3b593fd3877a9bf5900919681afd4ea4484f2.png)
+And the 2.8 inch TFT display will go in this-
 
-The schamatic i will use to make mine-
+![Screenshot 2026-12-15 230813](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/a7b168f8d1502417d07f25912443f2cd05403034bc77d0c5e689be5c15cb2c7f.png)
 
-![Screenshot 2026-12-12 213811](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/9eafa8c67548e046352e01bf9551d04fc579256ab9f772821cc7913ae242bc39.png)
+Then I started making the back cover. this started with this-
 
-![Screenshot 2026-12-12 213842](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/47b42c4e57d4cb8dba650e6827336f43be8fb3a4588a4400591ff211bb825309.png)
+![Screenshot 2026-12-15 231959](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/be352e41b805cd47687aeb42b651454c9277dfd197e61a954f1483f97a5728f9.png)
 
-then i researched what things are in favour of me and what are not. I removed many things from the board and did plenty much work. 
-I changed the stepper driver. the guy's was cool but i neede d cooler. instead of mechanical stopper, i will use TMC2209's driverr stopping system in obsticles. This is how i can save pins.
-my progress-
+![Screenshot 2026-12-15 232259](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/03037c0c181760430265b5f48d7b230ef0329711bab31d0b507d03494aaaebfd.png)
 
-![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/0a34a1c300377c7f2f37e4d2a12d38bca7d1a57a7441a988dd0984be4e2fbb03.png)
+I was taking every measurement from the PCB of week -2 project. 
 
-Added new components
+![Screenshot 2026-12-15 232815](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/eb7ec9a1e089d88322e9410f239f99bae7be0a79da309a8659d7415d09e4af0b.png)
 
-![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/3cbc3c05fd9c22ce6aaadd940943fc1584c8f20a0f3eb491e572f8ab80811b0a.png)
+I added a place where the ESP32 dev board will fot in and screwed. It will accessible easily so i kept it in the back cover.
 
-removed and replaced many of the components
+![Screenshot 2026-12-15 233602](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/d763122fd7d41d020e07dd0da122e9dd869e2331d4748e306720125a93469d49.png)
 
-![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/ad72609ea3ed1b9a9897b8764600575b1c53f553ad69cbb1267e7366ec5c7fb5.png)
+As it has speakers, so it need speaker holes for sound. I had a really cool idea about it. I made a noce hole system in that by using reectangular pattern.
+
+![Screenshot 2026-12-16 000225](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/32facd538c987e38716eb899738651c8dee794e13a3a07da12c5789ca3b01f47.png)
+
+![Screenshot 2026-12-16 000608](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/807bc61f4240670773b1b1efdbbcc788a96878b8b7ab808e346680ca0d1c3839.png)
+
+And it looks like this in final
+
+![Screenshot 2026-12-16 000654](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/60bf701194aee631c93adcb213e66b66f1750c9842eb763ae7018561772cac18.png)
+
+Also a socket for the microphone module that will hear my voice.
+
+![Screenshot 2026-12-16 001956](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/030048c0ae20ec95079c6ab4da9726566014ca6419a29d3643d54c1083be896f.png)
+
+And the final look is this-
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/3b5e6e437085737652c415a21b2e756088939b17d85053d5fab4e14a8ce30eb3.png)
