@@ -19,7 +19,7 @@
 3. [2026-10-18: in this session i made the Cover for my casing and it was half done. I just made the battery get in , snap and lock part. other work is loading](#2026-10-18-in-this-session-i-made-the-cover-for-my-casing-an)
 4. [2026-10-18: In this session I made the upper cover according to the PCB. the work is almost done.Just left is finalizing.](#2026-10-18-in-this-session-i-made-the-upper-cover-according-)
 5. [2026-11-23: In this session i opened Autodeck fusion and made the encloser for week 1 for the Aerodeck v2 model. In the previous session i have built the encloser is no need in use.](#2026-11-23-in-this-session-i-opened-autodeck-fusion-and-made)
-6. [2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining](#2026-11-24-in-this-session-i-fully-completed-the-week-1-encl)
+6. [2026-11-24: 1 extra hour for the plans of the 3d model. earlier i made an sketch how i gonna build this. i lost it but i remembered the tiny details of it. I made it according to the exact sketch.](#2026-11-24-1-extra-hour-for-the-plans-of-the-3d-model-earlie)
 7. [2026-11-27: In this session i started making enclosure dor week 4 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.](#2026-11-27-in-this-session-i-started-making-enclosure-dor-we)
 8. [2026-11-27: In this session i fully completed the week-3 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so](#2026-11-27-in-this-session-i-fully-completed-the-week-3-encl)
 9. [2026-12-14: 1 extra hour for the plans of the 3d model. earlier i made an sketch how i gonna build this. i lost it but i remembered the tiny details of it. I made it according to the exact sketch.](#2026-12-14-1-extra-hour-for-the-plans-of-the-3d-model-earlie)
@@ -112,9 +112,11 @@ I put down holes where it was necessary
 
 [Timelapse](https://lookout.hackclub.com/api/media/ff3fa87d-677b-4aaa-8c40-66418d0f0117/video.mp4)
 
-### 2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining
+### 2026-11-24: 1 extra hour for the plans of the 3d model. earlier i made an sketch how i gonna build this. i lost it but i remembered the tiny details of it. I made it according to the exact sketch.
 
 **3.15h**
+
+1 extra hour for the plans of the 3d model. earlier i made an sketch how i gonna build this. i lost it but i remembered the tiny details of it. I made it according to the exact sketch.
 
 In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining
 
