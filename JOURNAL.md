@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 15.47h | 9 |
+| Week 2 | Tier 1 | 17.04h | 9 |
 
 ## Contents
 
@@ -193,7 +193,7 @@ also there a re many works remaining like finishing up github repository and oth
 
 ### 2026-12-14: In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much
 
-**2h**
+**3.57h**
 
 In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much
 
@@ -235,3 +235,5 @@ Also a socket for the microphone module that will hear my voice.
 And the final look is this-
 
 ![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/3b5e6e437085737652c415a21b2e756088939b17d85053d5fab4e14a8ce30eb3.png)
+
+[Timelapse](https://lookout.hackclub.com/api/media/dad042a9-60a7-4ac9-b41b-d88a656e4b44/video.mp4)
