@@ -20,7 +20,7 @@
 4. [2026-10-18: In this session I made the upper cover according to the PCB. the work is almost done.Just left is finalizing.](#2026-10-18-in-this-session-i-made-the-upper-cover-according-)
 5. [2026-11-23: In this session i opened Autodeck fusion and made the encloser for week 1 for the Aerodeck v2 model. In the previous session i have built the encloser is no need in use.](#2026-11-23-in-this-session-i-opened-autodeck-fusion-and-made)
 6. [2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining](#2026-11-24-in-this-session-i-fully-completed-the-week-1-encl)
-7. [2026-11-27: In this session i started making enclosure dor week 3 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.](#2026-11-27-in-this-session-i-started-making-enclosure-dor-we)
+7. [2026-11-27: In this session i started making enclosure dor week 4 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.](#2026-11-27-in-this-session-i-started-making-enclosure-dor-we)
 8. [2026-11-27: In this session i fully completed the week-3 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so](#2026-11-27-in-this-session-i-fully-completed-the-week-3-encl)
 9. [2026-12-14: In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much](#2026-12-14-in-this-session-i-made-week-3-enclosure-this-proj)
 
@@ -120,11 +120,11 @@ In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining
 
 [Timelapse](https://lookout.hackclub.com/api/media/63ffae11-59f6-491e-a403-cd9ba3f67202/video.mp4)
 
-### 2026-11-27: In this session i started making enclosure dor week 3 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.
+### 2026-11-27: In this session i started making enclosure dor week 4 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.
 
 **1.4h**
 
-In this session i started making enclosure dor week 3 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects. 
+In this session i started making enclosure dor week 4 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects. 
 
 my progress in this session-
 
