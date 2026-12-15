@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 14.47h | 9 |
+| Week 2 | Tier 1 | 15.47h | 9 |
 
 ## Contents
 
@@ -114,9 +114,43 @@ I put down holes where it was necessary
 
 ### 2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining
 
-**2.15h**
+**3.15h**
 
 In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining
+
+In this session I made the button system of the enclosure. as it has 5 tactile buttons it should be in use and look cool.
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/5c811f1eb6740650acb77e2c72df7a142f146bdfbe3735a35eae32a2b2087a63.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/f767fbcebe468c818bd7fa012219c39d52f367a17145adfe9cdcc00c378f20a8.png)
+
+I placed a hole in the enclosure in the exact same spot. I am getting this coordinates from the PCB of week-1.
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/424444bf6d0f375898432f411fe156626172a7cb381e142e9947c7d56761e426.png)
+
+I made this system for easy attach and detach the front panel.
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/1fec7222963dbe29dc13b30204fab9d3cbda65856cda8fcbc6f659e86030080b.png)
+
+Then i drew a bunch of holes where it needed and overhangs for the PCB. this took a lot more.
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/6dc39b88f4ff596e2ffcdf660b3055ff426a370c9a14a90363166fbc8ce10a87.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/986cf7dff44d829e97be43c7eeebf0a1f7a344893a6796d7737210331855d396.png)
+
+added 2 extra buttons for resest and boot and added some screw holes.
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/1980b71266cd25bbbbf35ba391a9fc78cb18cd7521d7369853dfdb162d5ac6f1.png)
+
+I placed everything in bamboolab sudio to see if everything works
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/b521f48b93e05b4ec28e793f955af46fdc542d2cfe9322200112b7334fe1f466.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/c4f1265a84a68b43b8811fe4cbbd74789443cb169ae4df2a4b55b63494878379.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/06a63b8aaa5a5f4896556c1c30176331d12a3d4cf894195fdee22a373097f457.png)
+
+![image](https://halflife.hackclub-assets.com/sessions/kLADEc5sK2Fovm0wktiefGOUmtv4XzPH/06a63b8aaa5a5f4896556c1c30176331d12a3d4cf894195fdee22a373097f457.png)
 
 [Timelapse](https://lookout.hackclub.com/api/media/63ffae11-59f6-491e-a403-cd9ba3f67202/video.mp4)
 
