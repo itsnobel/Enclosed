@@ -22,7 +22,7 @@
 6. [2026-11-24: In this session i fully completed the Week 1 enclosure. Week 3, 4 is remaining](#2026-11-24-in-this-session-i-fully-completed-the-week-1-encl)
 7. [2026-11-27: In this session i started making enclosure dor week 4 project. This is a resubmission, so i wanted to put all enclosures in the same week project. so this project contains 2 sub projects.](#2026-11-27-in-this-session-i-started-making-enclosure-dor-we)
 8. [2026-11-27: In this session i fully completed the week-3 enclosure. That looks insane. i aded a unique type of back cover for it that requires a lot less space dor screws and looks pretty cool as well. I added so](#2026-11-27-in-this-session-i-fully-completed-the-week-3-encl)
-9. [2026-12-14: In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much](#2026-12-14-in-this-session-i-made-week-3-enclosure-this-proj)
+9. [2026-12-14: 1 extra hour for the plans of the 3d model. earlier i made an sketch how i gonna build this. i lost it but i remembered the tiny details of it. I made it according to the exact sketch.](#2026-12-14-1-extra-hour-for-the-plans-of-the-3d-model-earlie)
 
 ## Design
 
@@ -191,9 +191,11 @@ also there a re many works remaining like finishing up github repository and oth
 
 [Timelapse](https://lookout.hackclub.com/api/media/6fe5085f-4f5a-4e5a-ad64-507e7dcd1841/video.mp4)
 
-### 2026-12-14: In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much
+### 2026-12-14: 1 extra hour for the plans of the 3d model. earlier i made an sketch how i gonna build this. i lost it but i remembered the tiny details of it. I made it according to the exact sketch.
 
 **3.57h**
+
+1 extra hour for the plans of the 3d model. earlier i made an sketch how i gonna build this. i lost it but i remembered the tiny details of it. I made it according to the exact sketch.
 
 In this session I made week-3 enclosure. this project was sent for resubmission and I wanted to make the Cute desktop bot(allay) enclosure in this session. It didnt took much
 
