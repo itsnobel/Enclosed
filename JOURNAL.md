@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv63up3f0luz01n0m4iaqvc7)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> Fusion 360 3d CAD enclosure made for week 1(Aerodeck) and week 4(PicoScope-X). The enclosures are designed to be compact, lightweight and cool looking. The enclosures hold necessary navigation buttons and holes for wires or signal transmitters.
+> Fusion 360 3d CAD enclosure made for week 1(Aerodeck) , week-3 and week 4(PicoScope-X). The enclosures are designed to be compact, lightweight and cool looking. The enclosures hold necessary navigation buttons and holes for wires or signal transmitters.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
