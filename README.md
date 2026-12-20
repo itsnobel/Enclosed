@@ -27,7 +27,15 @@ An elongated, rectangular casing with slots on the casing edge, together with a 
 
 Functionality:
 
-This shields the central printed circuit board and separates the button holders/tops so that they can be individual components. This prevents unsightly bulges, enables two-tone printing and ensures that the buttons continue to move easily
+This shields the central printed circuit board and separates the button holders/tops so that they can be individual components. This prevents unsightly bulges, enables two-tone printing and ensures that the buttons continue to move easily.
+
+### Week 3 Display Enclosure
+Visual Appearance: small cute box shaped talking robot that has pores for mic modules, holes for speaker sound out. Also it has a pseudo antenna in its head that cant take signals but that is too cute to look. This structure looks like minecraft mob alley(week-3 project is named Alley for thiss reason)
+<img width="1170" height="801" alt="Screenshot 2026-12-21 010451" src="https://github.com/user-attachments/assets/0855a227-2d99-4d53-b503-65643fd86e23" />
+<img width="787" height="653" alt="Screenshot 2026-12-21 010502" src="https://github.com/user-attachments/assets/ee3ecde6-1fad-41e9-8bda-487b0e2d292f" />
+<img width="894" height="601" alt="Screenshot 2026-12-21 010523" src="https://github.com/user-attachments/assets/0c220dc9-c6b1-4f42-8253-4ac05241f8ab" />
+
+Function: The enclosure has holes for speakers. and it has little pores for mic module. also another side of the pore will sit a IR ray emitter. there is a place where ESP32 s3 will sit. and in front of enclosure, a 2.4 inch TFT screen will sit that will make it so much cute
 
 ### Week 4 Display Enclosure
 
@@ -40,6 +48,7 @@ Visual Appearance: Small rectangular enclosure with a left-hand viewing aperture
 <img width="1112" height="740" alt="Screenshot 2026-11-27 231256" src="https://github.com/user-attachments/assets/b1ba4dab-6a5e-4030-8c94-af33d49f5115" />
 
 Function: Protects and supports both the components like the PCB, RB2040 and display. There are 6 magnets designed to hold the back case of the main case. 4 pillars that will hold the PCB with the case.
+
 
 ---
 
